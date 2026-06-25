@@ -1,0 +1,265 @@
+.time-container{
+    
+    width: 282px;
+height: 282px;
+top: 697px;
+left: 147px;
+background-color: #191E39;
+opacity: 1;
+}
+
+.timer-bg{
+    display: flex;
+    width: 67vw;
+height: 31vh;
+margin: 20px;
+top: 670px;
+left: 94px;
+opacity: 1;
+border-radius: 19px;
+background: #1E2343;
+}
+.text-time{
+    margin-left: 60px;
+}
+.time-set-text{
+    margin: 40px;
+    width: 75px;
+    display: flex;
+    justify-content: space-around;
+height: 27px;
+top: 703px;
+left: 581px;
+opacity: 1;
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 26px;
+line-height: 106%;
+letter-spacing: 4%;
+ color: #949494;
+    display: flex;
+}
+.time-setting-container{
+    width: 40vw;
+}
+.time{
+     width: 51px;
+height: 42px;
+top: 600px;
+left: 73px;
+font-family: Roboto;
+font-weight: 400;
+font-style: SemiBold;
+font-size: 30px;
+color: #ffffff;
+line-height: 76%;
+letter-spacing: 4%;
+opacity: 1;
+margin-top: 34px;
+padding: 40px;
+margin-right: 20px;
+}
+.circle{
+ border: 6px solid #FF6A6A;
+width: 60;
+height: 54;
+top: 550px;
+left: 150px;
+opacity: 1;
+border-radius: 200px;
+border-width: 5px;
+background: #181D37;
+margin-top: 8px;
+}
+.timer-container{
+    border-radius: 105px;
+    box-shadow: 0px 6px 26px 0px #0000009C inset;
+    box-shadow: -3px -7px 16px 0px #5F58583B;
+    width: 175px;
+    height: 175px;
+     margin: 25px;
+     margin-bottom: 20px;
+     justify-content: center;
+     margin-left: 50px;
+     background: #191E39;
+}
+
+.timer-buttons-container{
+    display: flex;
+    justify-content: center;
+}
+.timer-input{
+    background-color: transparent;
+  width: 50px;
+height: 61;
+top: 800px;
+left: 595px;
+color: #ffffff;
+opacity: 1;
+display: flex;
+}
+
+.timer-input-container{
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+}
+ 
+.timer-button{
+    width: 202px;
+height: 27px;
+font-weight: 700;
+cursor: pointer;
+top: 934px;
+left: 581px;
+background: #FF6A6A;
+opacity: 1;
+border-width: 0px;
+margin-top: 20px;
+border-radius: 20px;
+color: #ffffff;
+
+
+}
+.timer-button-container{
+    display: flex;
+    justify-content: center;
+}
+ 
+
+@media screen and (max-width:767px){
+
+.timer-bg{
+    width:100%;
+    height:auto;
+    flex-direction:column;
+    align-items:center;
+    padding:20px;
+}
+
+.timer-container{
+    margin:20px auto;
+}
+
+.time-setting-container{
+    width:100%;
+}
+
+.time-set-text{
+    justify-content:space-around;
+    font-size:18px;
+}
+
+.timer-input-container{
+    justify-content:space-around;
+}
+
+.timer-button{
+    width:100%;
+}
+
+}
+
+
+
+@media screen and (min-width:768px) and (max-width:1023px){
+
+.timer-bg{
+    width:100%;
+    height:auto;
+}
+
+.timer-container{
+    margin-left:25px;
+}
+
+.time-setting-container{
+    width:60%;
+}
+
+.timer-button{
+    width:250px;
+}
+
+}
+
+@media (max-width:767px){
+
+.timer-bg{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    width:100%;
+    height:auto;
+
+    padding:20px;
+}
+
+.timer-container{
+    margin:0 auto 20px;
+}
+
+.time-setting-container{
+    width:100%;
+}
+
+.time-set-text{
+    display:flex;
+    justify-content:space-evenly;
+    font-size:18px;
+}
+
+.timer-input-container{
+    display:flex;
+    justify-content:space-evenly;
+    margin-top:15px;
+}
+
+.timer-input{
+    width:60px;
+    text-align:center;
+    font-size:18px;
+}
+
+.timer-button{
+    width:90%;
+    margin-top:25px;
+}
+}
+
+
+@media (min-width:768px) and (max-width:1023px){
+
+.timer-bg{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+
+    width:100%;
+    height:auto;
+    padding:20px;
+}
+
+.timer-container{
+    margin:0 30px 0 10px;
+}
+
+.time-setting-container{
+    width:100%;
+}
+
+.time-set-text{
+    justify-content:space-evenly;
+}
+
+.timer-input-container{
+    justify-content:space-evenly;
+}
+
+.timer-button{
+    width:220px;
+}
+}
+

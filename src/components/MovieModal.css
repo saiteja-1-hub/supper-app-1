@@ -1,0 +1,156 @@
+.model-flex{
+  display: flex;
+  justify-content: center;
+}
+.cross-flex{
+     
+    display: flex;
+}
+.cross-btn{
+height: 35px;
+width: 40px;
+margin-top: 48px;
+background:  white;
+margin-top: 20px;
+border-radius: 15px;
+cursor: pointer;
+}
+.model-card-first{
+    width: 40vw;
+}
+.model-card-second{
+    width: 60vw;
+}
+.model-image{
+   margin-left: 100px;
+   margin: 30px;
+}
+.model-para{
+    color:white ;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.model-card-discription{
+    color:white ;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+    z-index:999px;
+}
+
+.modal-content{
+    width:90%;
+    max-width:1000px;
+    background:#222;
+    border-radius:15px;
+    padding:20px;
+}
+
+.model-flex{
+    display:flex;
+    gap:20px;
+}
+
+.model-card-first{
+    width:35%;
+}
+
+.model-card-second{
+    width:65%;
+}
+
+.model-image{
+    width:100%;
+    border-radius:10px;
+}
+
+.cross-flex{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.cross-btn{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.model-para{
+    color:white;
+    font-size:22px;
+    margin:15px 0;
+}
+
+.model-card-discription{
+    font-size:16px;
+    line-height:1.5;
+}
+
+
+/*     Mobile */
+
+@media screen and (max-width:767px){
+
+.modal-content{
+    width:95%;
+}
+
+.model-flex{
+    flex-direction:column;
+}
+
+.model-card-first,
+.model-card-second{
+    width:100%;
+}
+
+.model-image{
+    width:200px;
+    display:block;
+    margin:auto;
+}
+
+.model-para{
+    font-size:18px;
+}
+
+.model-card-discription{
+    font-size:14px;
+}
+
+}
+
+
+/* 
+   Tablet
+  */
+
+@media screen and (min-width:768px) and (max-width:1023px){
+
+.modal-content{
+    width:95%;
+}
+
+.model-image{
+    width:220px;
+}
+
+.model-para{
+    font-size:22px;
+}
+
+}

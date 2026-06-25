@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+}
+
+.form-container {
+   
+  min-height: 100vh;
+  width: 100%;
+  background-color: #000000;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+.input{
+  background: #292929;
+
+}
+
+.img-container {
+  width: 100%;
+  min-height: 250px;
+  background-image: url("https://i.ibb.co/DHQmvPzD/image-13-3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 24px;
+}
+
+.form-heading {
+  font-family: Sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0;
+  max-width: 90%;
+}
+
+.form-fields {
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.form-super-heading {
+  margin: 0;
+  text-align: center;
+  font-family: "Single Day", cursive;
+  font-weight: 400;
+  font-size: 34px;
+  color: #72db73;
+}
+
+.form-para {
+  text-align: center;
+  color: #ffffff;
+  font-family: Sans-serif;
+  font-size: 20px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+.form-inputs {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input {
+  width: 100%;
+  height: 40px;
+  padding: 0 15px;
+  background: #292929;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+}
+
+.error-text {
+  color: red;
+  font-family: Sans-serif;
+  font-size: 12px;
+}
+
+.checkbox-container {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 10px;
+}
+
+.checkbox-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.checkbox-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.input-checkbox {
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.label-checkbox {
+  color: #7c7c7c;
+  font-family: Sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.flex-align-container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.submit-button {
+  width: 100%;
+  height: 44px;
+  background-color: #72db73;
+  border: none;
+  border-radius: 28px;
+  cursor: pointer;
+}
+
+.submit-text {
+  font-family: Sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.bottom-text {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 18px;
+}
+
+.form-second-bottom-most-para,
+.form-bottom-most-para {
+  color: #7c7c7c;
+  font-family: Sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.form-second-bottom-span,
+.form-bottom-span {
+  color: #72db73;
+  font-size: 13px;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+  .form-content {
+    flex-direction: row;
+  }
+
+  .img-container {
+    width: 50%;
+    min-height: 100vh;
+    padding: 40px;
+  }
+
+  .form-heading {
+    font-size: 40px;
+    max-width: 80%;
+  }
+
+  .form-fields {
+    width: 50%;
+    padding: 40px;
+  }
+
+  .form-super-heading {
+    font-size: 40px;
+  }
+
+  .form-para {
+    font-size: 24px;
+  }
+
+  .form-inputs,
+  .checkbox-container,
+  .flex-align-container,
+  .bottom-text {
+    max-width: 518px;
+  }
+
+  .submit-text {
+    font-size: 18px;
+  }
+
+  .label-checkbox {
+    font-size: 15px;
+  }
+}
+
+/* Laptop */
+@media screen and (min-width: 1024px) {
+  .img-container {
+    padding: 50px;
+  }
+
+  .form-heading {
+    font-size: 55px;
+    max-width: 90%;
+  }
+
+  .form-fields {
+    padding: 50px;
+  }
+
+  .form-inputs {
+    max-width: 518px;
+  }
+
+  .input {
+    height: 45px;
+  }
+
+  .submit-button {
+    height: 48px;
+  }
+}

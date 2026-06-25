@@ -1,0 +1,172 @@
+.movies-grid{
+    display: flex;
+     
+}
+.profile-logo{
+    height: 120px;
+    width: 150px;
+    background-size: cover;
+    border-radius: 50px;
+    margin: 20px;
+}
+.profile-flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.moves-heading{
+    width: 169px;
+height: 66px;
+top: 26px;
+left: 52px;
+font-family: Single Day;
+font-weight: 400;
+font-style: Regular;
+font-size: 47.33px;
+color: #72DB73;
+line-height: 140%;
+letter-spacing: 0%;
+opacity: 1;
+}
+
+.category-para {
+     color: #878787;
+    font-size: 30px;
+    margin: 0 0 20px 20px;
+    position: static;
+}
+
+.movies-page{
+    background-color: black;
+    height: 100%;
+    width: 100%;
+}
+
+.movies-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 10px;
+}
+
+.movies-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.moves-para{
+    width: 560px;
+     
+height: 42px;
+top: 129px;
+left: 92px;font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 30.42px;
+color: #ffffff;
+line-height: 140%;
+margin: 20px;
+letter-spacing: 2%;
+opacity: 1;
+}
+
+.category-section {
+    margin-bottom: 40px;
+}
+
+
+.movies-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 0 20px;
+}
+
+.movies-grid::-webkit-scrollbar {
+    height: 8px;
+}
+
+.movies-grid::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+}
+
+ 
+ 
+
+
+@media screen and (max-width:767px){
+
+.movies-page{
+    padding:15px;
+}
+
+.profile-flex{
+    flex-direction: column;
+    align-items:center;
+    text-align:center;
+}
+
+.profile-logo{
+    width:90px;
+    height:90px;
+    margin:15px 0;
+}
+
+.moves-heading{
+    font-size:34px;
+}
+
+.moves-para{
+    width:100%;
+    font-size:18px;
+}
+
+.category-para{
+    font-size:22px;
+    margin:20px 0 10px;
+}
+
+.movies-grid{
+    gap:12px;
+    padding:0;
+}
+
+.category-section{
+    margin-bottom:25px;
+}
+
+}
+
+
+/*  Tablet  */
+
+@media screen and (min-width:768px) and (max-width:1023px){
+
+.movies-page{
+    padding:20px;
+}
+
+.profile-logo{
+    width:120px;
+    height:120px;
+}
+
+.moves-heading{
+    font-size:42px;
+}
+
+.moves-para{
+    font-size:24px;
+    width:100%;
+}
+
+.category-para{
+    font-size:28px;
+}
+
+.movies-grid{
+    gap:18px;
+}
+
+}

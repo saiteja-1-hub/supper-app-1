@@ -1,0 +1,247 @@
+.categories-grid{
+    
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.category-card {
+    padding: 30px;
+   background-color: #483d8b; 
+   color: white;
+    margin: 10px;
+   border-radius: 15px;
+    cursor: pointer;
+   } 
+.selected {
+   border: 4px solid green;
+   }
+.categories-bg{
+    min-height:100vh;
+    width:100%;
+    background:#000;
+    display:flex;
+    gap:30px;
+    padding:40px;
+    box-sizing:border-box;
+}
+.categories-super-heading{
+   font-family: Single Day; 
+   font-weight: 400;
+    font-style: Regular;
+     font-size: 71px; 
+     line-height: 140%;
+      letter-spacing: 0%;
+       width: 253; 
+       height: 99;
+        top: 141px; 
+        left: 133px; 
+        opacity: 1; 
+        color: #72DB73; } 
+.category-error-container{
+   display: flex; 
+} 
+.categorie-heading{ 
+  width: 554; 
+  height: 316; 
+  top: 300px;
+   left: 133px; 
+  opacity: 1; 
+  font-family: 
+  Roboto; font-weight: 700; 
+  font-style: Bold; 
+  font-size: 68px; 
+  color: #ffffff;
+   line-height: 140%; 
+   letter-spacing: 0%; 
+  } 
+.error-category{ 
+  padding: 3px;
+   margin-left: 4px; 
+  font-family: Roboto; 
+  font-weight: 400; 
+  font-style: Regular; 
+  font-size: 25.14px;
+   margin-left: 5px; 
+   line-height: 106%;
+    letter-spacing: 2%; 
+    width: 342; 
+    height: 27; 
+    top: 828px;
+     left: 189px; 
+     opacity: 1;
+      color: #FF0000;
+     } 
+.categorie-top-container{
+    flex:1;
+}
+
+.categorie-bottom-container{
+    flex:1.5;
+}
+ .selected-categorie-container{ display: flex; 
+  margin: 5px;
+ } 
+.selectedCategorie{ top: 656px;
+   left: 381px; 
+  text-align: center;
+   padding: 4px; 
+  list-style: none;
+   font-family: Roboto; 
+  font-weight: 100;
+   font-style: Regular; 
+  font-size: 18px;
+   line-height: 86%;
+    letter-spacing: 2%;
+     color: #ffffff; 
+     width: 140px;
+      height: 42px;
+       border-radius: 21px; 
+       background-color: #FF0000;
+        opacity: 1; 
+      } 
+.selected-categories-row { 
+  display: flex;
+   flex-wrap: wrap;
+    gap: 10px;
+   margin-top: 16px;
+    align-items: center;
+   } 
+.x{ font-family: Roboto;
+   font-weight: 400;
+   font-style: Regular;
+    font-size: 26.33px;
+    line-height: 106%;
+     letter-spacing: 2%;
+     width: 16;
+      height: 22; 
+      top: 656px;
+    left: 283px;
+    color: #085C00; 
+   }
+ .next-btn{
+   background: #148A08;
+   width: 100px; height: 38px;
+    top: 1010px; border: 0px;
+     left: 1394px; opacity: 1; 
+     cursor: pointer;
+      border-radius: 30px; 
+      color: #ffffff;
+     }
+.next-btn-container{
+   display: flex;
+    justify-content: flex-end; 
+  }
+
+
+  
+/* Mobile */
+ 
+
+@media screen and (max-width:767px){
+
+.categories-bg{
+    flex-direction:column;
+    padding:20px;
+    gap:30px;
+}
+
+.categorie-top-container,
+.categorie-bottom-container{
+    width:100%;
+    flex:none;
+}
+
+.categories-super-heading{
+    font-size:42px;
+    text-align:center;
+}
+
+.categorie-heading{
+    font-size:34px;
+    width:100%;
+    height:auto;
+    text-align:center;
+}
+
+.selected-categories-row{
+    justify-content:center;
+}
+
+.category-error-container{
+    justify-content:center;
+}
+
+.error-category{
+    font-size:16px;
+}
+
+.categories-grid{
+    grid-template-columns:1fr;
+    gap:16px;
+}
+
+.next-btn-container{
+    justify-content:center;
+    margin-top:25px;
+}
+
+.next-btn{
+    width:170px;
+    height:48px;
+    font-size:18px;
+}
+}
+
+
+ 
+/* Tablet */
+ 
+
+@media screen and (min-width:768px) and (max-width:1023px){
+
+.categories-bg{
+    flex-direction:column;
+    padding:30px;
+}
+
+.categorie-top-container,
+.categorie-bottom-container{
+    width:100%;
+}
+
+.categories-super-heading{
+    font-size:56px;
+    text-align:center;
+}
+
+.categorie-heading{
+    font-size:48px;
+    width:100%;
+    height:auto;
+    text-align:center;
+}
+
+.selected-categories-row{
+    justify-content:center;
+}
+
+.category-error-container{
+    justify-content:center;
+}
+
+.categories-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.next-btn-container{
+    justify-content:center;
+    margin-top:30px;
+}
+
+.next-btn{
+    width:180px;
+    height:50px;
+    font-size:18px;
+}
+}
