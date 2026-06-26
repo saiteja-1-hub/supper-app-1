@@ -79,7 +79,7 @@ const WeatherWidget = () => {
       <div className="vertical-line"></div>
 
        <div> 
-          <p className="cloud-icon"> {weather.temperature}°C</p>
+          <p className="temperature"> {weather.temperature}°C</p>
 
         <div className="small-weather-flex">  
           <img className="wether-icon" src="https://res.cloudinary.com/deeks3t4f/image/upload/v1782409067/Vector_4_qnubxr.png" />

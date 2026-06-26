@@ -93,11 +93,19 @@
   height: 90px;
   background: rgba(255,255,255,.4);
 }
-
+.temperature{
+  color: white;
+  font-family: sans-serif;
+  font-size: 40px;
+ }
 /* ================= MOBILE ================= */
 
 @media (max-width:768px){
-
+ .temperature{
+  color: white;
+  font-family: sans-serif;
+  font-size: 40px;
+ }
 .date-bg{
 
 flex-direction:column;
@@ -155,7 +163,11 @@ justify-content:center;
 /* ================= TABLET ================= */
 
 @media (min-width:769px) and (max-width:1024px){
-
+.temperature{
+  color: white;
+  font-family: sans-serif;
+  font-size: 40px;
+ }
 .date-text{
 
 font-size:22px;
