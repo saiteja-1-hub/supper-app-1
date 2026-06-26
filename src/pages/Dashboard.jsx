@@ -36,7 +36,7 @@ const Dashboard = () => {
 
     <img
       className="profile-image"
-      src="https://res.cloudinary.com/deeks3t4f/image/upload/v1782327486/image_14_1_qtguum.png"
+      src="https://res.cloudinary.com/deeks3t4f/image/upload/v1782419274/image_14_3_dwfl2c.png"
       alt="profile"
     />
 

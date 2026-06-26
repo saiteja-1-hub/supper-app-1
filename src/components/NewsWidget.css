@@ -42,12 +42,12 @@
   width: 100%;
   padding: 20px;
   box-sizing: border-box;
-  height: 500px;
+  height: 450px;
   background: #ffffff;
 
   color: #222;
-
-  font-size: 16px;
+  font-weight: 200;
+  font-size: 20px;
 
   line-height: 1.7;
 

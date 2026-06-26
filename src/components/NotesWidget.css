@@ -1,8 +1,8 @@
 /* ================= NOTES WIDGET ================= */
 
 .notes-bg {
-  width: 100%;
-  min-height: 420px;
+   min-width: 350px;
+  min-height: 470px;
 
   background: #F1C75B;
 
@@ -109,7 +109,7 @@ min-height:240px;
 @media (max-width:768px){
 
 .notes-bg{
-
+width: 100%;
 min-height:340px;
 
 padding:15px;

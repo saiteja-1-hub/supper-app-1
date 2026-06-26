@@ -15,12 +15,13 @@
 }
 
 .moves-heading{
-    width: 169px;
-height: 66px;
+    width: 369px;
+height: 40px;
 top: 26px;
 left: 52px;
 font-family: Single Day;
 font-weight: 400;
+margin: 10px;
 font-style: Regular;
 font-size: 47.33px;
 color: #72DB73;

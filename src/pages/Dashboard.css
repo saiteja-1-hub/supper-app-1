@@ -58,8 +58,9 @@
 /* IMAGE */
 
 .profile-image {
-  width: 170px;
-  height: 190px;
+  width: 150px;
+  height: 200px;
+  background-size: cover;
   object-fit: cover;
   border-radius: 25px;
   flex-shrink: 0;

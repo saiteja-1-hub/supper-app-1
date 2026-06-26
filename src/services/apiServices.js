@@ -65,13 +65,17 @@ export const fetchCurrentWeather = async (city, openWeatherKey) => {
 // News Fetcher Method
 export const fetchTopHeadlines = async (
   category = "general",
-  newsKey
-) => {
+   newsKey
+  ) => {
   try {
-    const response = await newsClient.get(
-      `/top-headlines?category=${category}&language=en&apiKey=${newsKey}`
-    );
-
+    const response = await newsClient.get("/top-headlines", {
+      params: {
+        category,
+        language: "en",
+        apiKey: newsKey,
+      },
+    });
+    
     console.log("NEWS RESPONSE:", response.data);
 
     return response.data.articles || [];
