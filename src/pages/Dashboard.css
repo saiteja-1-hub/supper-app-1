@@ -1,149 +1,229 @@
-.user-widget{
-    width:100%;
-    min-height:300px;
-    background:#5746EA;
-    border-radius:19px;
-    margin:20px 0;
-    padding:20px;
-    box-sizing:border-box;
+/* ---------------- Dashboard ---------------- */
+
+.dashboard-container {
+  min-height: 100vh;
+  width: 100%;
+  background: #000;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  align-items: flex-start;
 }
 
-.profile-image{
-    width:180px;
-    height:200px;
-    margin:20px;
-    border-radius:40px;
-}
-.profile-name{
-    margin: 0;
-    margin-left: 30px;
-    color: #fff;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.4;
-}
-.profile-details-con{
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-top: 20px;
-}
-.profile-email{
-    margin: 0;
-    margin-left: 30px;
-    color: #fff;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.4;
+/* LEFT */
+
+.dashboard-left {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.profile-username{
-    margin: 0;
-    margin-left: 30px;
-    color: #fff;
-    font-size: 36px;
-    font-weight: 600;
-    line-height: 1.2;
-}
-.category-con{
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+/* RIGHT */
 
-  margin-top: 12px;
-  margin-left: 30px;
-  width: 220px;
+.dashboard-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
-.category{
-  background: #9F94FF;
+
+/* USER + NOTES */
+
+.profile-notes-flex {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* USER CARD */
+
+.user-widget {
+  width: 100%;
+  background: #5746ea;
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* PROFILE */
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* IMAGE */
+
+.profile-image {
+  width: 170px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 25px;
+  flex-shrink: 0;
+}
+
+/* DETAILS */
+
+.profile-details-con {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-name,
+.profile-email {
+  margin: 0;
   color: white;
-  padding: 8px 12px;
-  border-radius: 21px;
-  text-align: center;
-  font-size: 14px;
+  font-size: 18px;
 }
 
-.profile-info{
-    display:flex;
-    align-items:flex-start;
-    gap:20px;
+.profile-username {
+  margin: 0;
+  color: white;
+  font-size: 34px;
 }
+
+/* CATEGORY */
+
+.category-con {
+  margin-top: 20px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.category {
+  background: #9f94ff;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 15px;
+}
+
+/* BUTTON */
+
+.browsering-btn {
+  width: 220px;
+  height: 45px;
+  align-self: flex-end;
+
+  border: none;
+  border-radius: 25px;
+
+  background: #148a08;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 17px;
+
+  transition: .3s;
+}
+
+.browsering-btn:hover {
+
+  background: #16960a;
+
+}
+
+/* ---------------- Tablet ---------------- */
+
+@media (max-width:1024px){
 
 .dashboard-container{
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    background: #000;
-    width: 100%;
-    min-height: 100vh;
-    padding: 20px;
-    gap: 20px;
-    box-sizing: border-box;
+
+flex-direction:column;
+
+}
+
+.dashboard-left,
+.dashboard-right{
+
+width:100%;
+
 }
 
 .profile-notes-flex{
-    display: flex;
-}
-.dashboard-left{
-    width: 72%;
-}
-.dashboard-right{
-    width: 28%;
-    min-width: 320px;
+
+flex-direction:column;
+
 }
 
-@media (max-width:767px){
+.browsering-btn{
 
-.profile-info{
-    flex-direction:row;
-    align-items:flex-start;
+width:250px;
+
+align-self:center;
+
 }
 
-.profile-details-con{
-    gap:6px;
-    margin-top:10px;
 }
 
-.profile-name,
-.profile-email{
-    margin-left:0;
-    font-size:14px;
-}
+/* ---------------- Mobile ---------------- */
 
-.profile-username{
-    margin-left:0;
-    font-size:22px;
-}
+@media (max-width:768px){
 
-.category-con{
-    margin-left:0;
-    margin-top:12px;
-}
-}
+.dashboard-container{
 
-@media (min-width:768px) and (max-width:1023px){
+padding:15px;
 
-.profile-details-con{
-    gap:8px;
-}
-
-.profile-name,
-.profile-email{
-    margin-left:0;
-    font-size:17px;
-}
-
-.profile-username{
-    margin-left:0;
-    font-size:30px;
-}
-
-.category-con{
-    margin-left:0;
-}
 }
 
 .profile-info{
-    display:flex;
-    align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.profile-image{
+
+width:120px;
+
+height:140px;
+
+}
+
+.profile-details-con{
+
+align-items:center;
+
+}
+
+.profile-name{
+
+font-size:16px;
+
+}
+
+.profile-email{
+
+font-size:16px;
+
+}
+
+.profile-username{
+
+font-size:24px;
+
+}
+
+.category-con{
+
+justify-content:center;
+
+}
+
+.browsering-btn{
+
+width:100%;
+
+}
+
 }

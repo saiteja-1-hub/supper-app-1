@@ -1,17 +1,12 @@
 import React, { useEffect, useState } from "react";
 import { fetchTopHeadlines } from "../services/apiServices";
 
-import { useNavigate } from "react-router-dom";
+ 
 
 import  "./NewsWidget.css"
 
 const NewsWidget = () => {
 
-  const navigate = useNavigate();
-
-   const handleBrowsering = () => {
-   navigate("/movies");
-   };
   
    const [articles, setArticles] = useState([]);
 const [index, setIndex] = useState(0);
@@ -56,7 +51,7 @@ if (articles.length === 0) {
 
    
 return (
-    <> 
+    
   <div className="news-bg">
 
     <img className="news-image"
@@ -73,16 +68,7 @@ return (
     </div>
 
   </div>
-
-  <div> 
-     <button
-      className="browsering-btn"
-      onClick={handleBrowsering}
-      >
-      Browse Movies
-      </button>
-    </div>
-    </>
+   
 );
 };
 

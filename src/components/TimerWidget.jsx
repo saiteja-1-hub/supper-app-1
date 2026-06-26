@@ -1,4 +1,7 @@
 import React, { useEffect, useState } from "react";
+
+ 
+
 import "./TimerWidget.css";
 
 const TimerWidget = () => {
@@ -8,6 +11,9 @@ const TimerWidget = () => {
   const [timeLeft, setTimeLeft] = useState(0);
   const [running, setRunning] = useState(false);
   const [paused, setPaused] = useState(false);
+
+
+   
 
   useEffect(() => {
     let interval = null;
@@ -63,6 +69,7 @@ const handleStart = () => {
   const buttonLabel = !running && !paused ? "Start" : running ? "Pause" : "Restart";
 
   return (
+     
     <div className="timer-bg">
  
       <div className="timer-container"> 
@@ -108,7 +115,13 @@ const handleStart = () => {
         <button className="timer-button" onClick={handleButtonClick}>{buttonLabel}</button>
         </div>
       </div>
-    </div>
+  </div>
+ 
+ 
+      
+
+  
+
   );
 };
 

@@ -1,5 +1,7 @@
 import React from "react";
 import { useStore } from "../store/useStore";
+
+import { useNavigate } from "react-router-dom";
  
 import WeatherWidget from "../components/WeatherWidget";
 import NewsWidget from "../components/NewsWidget";
@@ -12,7 +14,12 @@ import "./Dashboard.css"
 const Dashboard = () => {
   const user = useStore((state) => state.user);
   const categories = useStore((state) => state.categories);
-  
+   
+   const navigate = useNavigate();
+     
+        const handleBrowsering = () => {
+        navigate("/movies");
+        };
    
   return (
    <div className="dashboard-container">
@@ -43,7 +50,7 @@ const Dashboard = () => {
       <h2 className="profile-username">{user.username}</h2>
       
       </div>
-      
+
       <div className="category-con">
         {categories.map(category => (
           <span className="category" key={category}>
@@ -73,6 +80,14 @@ const Dashboard = () => {
 
   <div className="dashboard-right">
       <NewsWidget />
+        <div> 
+     <button
+      className="browsering-btn"
+      onClick={handleBrowsering}
+      >
+      Browse Movies
+      </button>
+    </div>
   </div>
 
 </div>
